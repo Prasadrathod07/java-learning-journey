@@ -23,16 +23,36 @@ Refactoring for Clarity (Cleaning messy code without changing its output)
     and adding new features much faster and safer.
 */
 
+
+//Clear Naming rules
+/*
+   Class Name --> PascalCase (First letter Capital, always a Noun / Thing)
+       eg : class BillCalculator, class StudentAccount
+
+    Method Name --> camelcase (Starts with small letter, clear meaningful word)
+       eg: sendEmail() , saveUser()
+
+    Variable Name ---> camelCase (Starts with small letter, clear meaningful word) -- eg. createAccount
+
+    Boolean Variable --> camelCase(Ask a Yes/No question using is , has , can)
+      eg : isActive , hasDiscount , canVote
+
+    Constant (Fixed Value) ---> Upper_SNAKE_CASE (All Capital letters with underscore)
+     eg : DISCOUNT_RATE , MAX_LOGIN_ATTEMPTS
+
+
+*/
+
 public class CleanCodeRefactoring {
 
     public static void main(String[] args) {
-        // This code works fine (Output: 900.0), but it is ugly and hard to read!
-        double ans = calc(500, 2);
+        // This code works fine (Output: 900.0), but it is ugly and hard to read
+        double ans = calculate(500, 2);
         System.out.println("Final Bill: " + ans);
     }
 
-    // BAD CODE: Let's clean this using IntelliJ shortcuts!
-    static double calc(double p, int q) {
+    // BAD CODE: Let's clean this using IntelliJ shortcuts
+    static double calculate(double p, int q) {
         double t = p * q;
         if (t >= 1000) {
             double d = t * 0.10;
