@@ -1,0 +1,1 @@
+-- DML & DQL : INSERT, SELECT, UPDATE, DELETE, pagination
