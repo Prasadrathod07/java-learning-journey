@@ -1,0 +1,103 @@
+--> SQL is a programming language that is use to manage and manupulate relational database
+- CREATE TABLE
+- MODIFY TABLES
+- RETRIEVE DATA
+- DELETE DATA
+- MODIFY ACCESS
+ 
+ 
+--> Structured query language : structured data deal - organizad table follow a strict formate
+
+--> main categories of SQL commands
+   - DDL - Data defination language
+   - DML - Data manupulation language 
+   - DCL - Data control language
+
+Data Defination Language : 
+                CREATE : used to create databale , table , indexed and more
+                ALTER  : used to modify existing database objects (eg - add or remove a column from a table)
+                Drop   : use to delete entire database , table or other objects
+
+Data Manipulation Language :
+   inset , update , or delete data within the database table 
+                
+                INSERT : adds new records into a table
+                UPDATE : Modifies existing records in a table
+                DELETE : removes records from a table
+
+Data Query Language :
+                  SELECT : retirves data from one or more tables
+
+
+
+Data Control Language: use to control acces to data in a database
+                GRANT : gives a user access privileges to database objects
+                REVOKE : Removes access privileges from a user
+
+
+TCL
+
+
+
+================================================================
+          SQL NAMING CONVENTIONS
+
+
+Golden Rule: Keep everything in snake_case
+  (all small letters + underscores between words)
+
+
+
+BASIC RULES TO REMEMBER
+
+- Start names with a letter (a-z).
+- Only use letters, numbers, and underscores (_). No spaces
+- Never use SQL words as names -> like: user, order, date, group
+- Write full words, don't shorten unless obvious (id, url are fine)
+  ex: customer_address  (not cust_addr)
+
+
+NAMING TABLES & COLUMNS
+
+[ Tables ]
+  -> Use plural names (users, orders, products)
+  -> Don't add "tbl_" at the start. Just keep it clean.
+
+[ Columns ]
+  -> Use singular names (price, email, city)
+  -> Don't repeat the table name!
+     - Inside "users" table -> write "email", NOT "user_email"
+
+[ Keys ]
+  -> Primary Key : id  (or user_id, order_id)
+  -> Foreign Key : <other_table_singular>_id
+                   ex: user_id (links to users table)
+
+[ True / False (Booleans) ]
+  -> Start with: is_ , has_ , or can_
+  -> ex: is_active, has_paid, can_edit
+
+[ Dates & Time ]
+  -> Only Date (YYYY-MM-DD)  --> end with _date  (ex: birth_date)
+  -> Date + Time (Timestamp) --> end with _at    (ex: created_at, updated_at)
+
+
+
+
+
+INDEXES & CONSTRAINTS
+
+  pk_  = Primary Key   -> pk_users
+  fk_  = Foreign Key   -> fk_orders_user_id
+  uq_  = Unique        -> uq_users_email
+  ix_  = Index         -> ix_orders_created_at
+
+
+
+WRITING QUERIES
+
+- SQL commands in CAPITAL letters -> SELECT, FROM, WHERE, JOIN
+- Table aliases: don't use random letters like "a" or "b"
+  Use short forms -> "usr" for users, "ord" for orders
+
+

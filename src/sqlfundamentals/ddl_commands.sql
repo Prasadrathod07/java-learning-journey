@@ -114,3 +114,41 @@ CREATE TABLE order(
 
  -- modify
  ALTER TABLE customer MODIFY COLUMN surname INTEGER;
+
+
+-- TRUNCATE : this command is used to remove all rows from the table but structure or the table still exists
+   TRUNCATE TABLE customer;
+
+-- RENAME
+-- create database
+CREATE DATABASE campus;
+USE campus
+CREATE TABLE class_a (
+                         id INT PRIMARY KEY NOT NULL,
+                         name VARCHAR(150) NOT NULL
+);
+ALTER TABLE class_a RENAME TO first_year;
+
+SELECT * FROM class_a;
+SELECT * FROM first_year;
+SHOW tables;
+
+
+--FOREIGN KEY
+CREATE TABLE mess(
+                     id  INT PRIMARY KEY NOT NULL,
+                     name VARCHAR(150) NOT NULL,
+                     roll_number INT UNIQUE NOT NULL,
+
+                     CONSTRAINT student_id FOREIGN KEY (roll_number) REFERENCES first_year(roll_number)
+);
+
+
+--CHECK
+CREATE TABLE mess (
+                      id INT PRIMARY KEY NOT NULL,
+                      name VARCHAR(150) NOT NULL,
+                      roll_number INT UNIQUE NOT NULL,
+                      age INT NOT NULL,
+                      CONSTRAINT valid_age CHECK (age > 5)
+);
