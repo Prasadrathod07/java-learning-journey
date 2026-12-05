@@ -143,3 +143,5 @@ LEFT JOIN orders ON users.id = orders.user_id;
  -- > first get all users , then fetch all their orders together in one single query
       -- eager loading
 SELECT * FROM orders WHERE user_id IN (1, 2, 3, ..., 100);
+indexes; basic `EXPLAIN`;
+introduction to isolation levels and N+1 queries.

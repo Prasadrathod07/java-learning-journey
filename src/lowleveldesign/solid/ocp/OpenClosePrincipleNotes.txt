@@ -1,0 +1,10 @@
+Open Closed Principle
+
+--> code should be open for execution but closed for modification
+--> one should be able to add new functionality without changing the already tested and existing code
+
+-- > using interface and adding classes for individual work and can add new to that
+
+-- we can easily add new feature or behaviours when required changes
+-- not edit or change existing which is already tested code to add new features
+

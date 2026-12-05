@@ -1,0 +1,69 @@
+-- Introduction to System Design --
+
+** LLD --> code structure
+- Scalability
+- Maintainability
+- Reusability --> plug and play model
+
+
+** HLD(high level design)
+ deal with --> Tech stack , Database ,Server scaling , cost optimization , cashing
+
+
+-- If DSA is the brain of an application and LLD is the skeleton
+
+
+
+** UML diagrams
+
+1) Structural
+==>> class diagram
+
+   - class structure
+   - connection
+                     <<abstract>>
+      rectangular drow karto first top section class_name
+      - second section -> variable like + brand : string
+                                        + model : string
+                                        # engine : int
+      - third section -> methods like : - brake() : void
+
+      -- access modifier --> user before variable name and method name
+                for representation to public we use symbol '+'
+                                             for protected '#'
+                                               for private '-'
+
+2) Behavioural --> associations / connection
+==>> sequence diagram
+
+class association --> inheritance
+and
+object association -->  simple association | aggregation | composition
+
+
+Inheritance : ( is a ) relationship -- represent with this arrow '-->'
+
+composition : (has a) relationship
+              simple association --> arjun lives in a house simple relationship in both []-->[]
+              aggregation '--<>' represent with -->inside this there is multiple thing seperate but they are attached with '--<>' this sign
+              composition --> chair have there arms , seat , wheels this not indipendently work - chair made with these all parts so that is composition relation sing '--<filed>'
+
+
+
+
+=========================
+
+SOLID PRINCIPLE
+
+// what problem we faced withoud design principles
+     Problem :
+              Maintanability
+              Readability
+              bugs
+
+--> SOLID
+    S - Single responsibility principle
+    O - Open close principle
+    L - Liskov substitution principle
+    I - Interface segregation principle
+    D - Dependency inversion principle

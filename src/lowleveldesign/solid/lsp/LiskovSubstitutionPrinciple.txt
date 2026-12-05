@@ -1,0 +1,5 @@
+-- Liskov Substitution Principle --
+
+if a child class extends a parent class then we should be able to replace
+the parent object with the child object without breaking the application behavior
+
