@@ -2,5 +2,10 @@
 <project version="4">
   <component name="SqlDialectMappings">
     <file url="file://$PROJECT_DIR$/src/sqlfundamentals/ddl_commands.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/sqlfundamentals/dml_dql_commands.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/sqlfundamentals/grouping.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/sqlfundamentals/indexes.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/sqlfundamentals/joins.sql" dialect="GenericSQL" />
+    <file url="file://$PROJECT_DIR$/src/sqlfundamentals/transactions_acid.sql" dialect="GenericSQL" />
   </component>
 </project>

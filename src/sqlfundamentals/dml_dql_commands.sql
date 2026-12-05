@@ -37,7 +37,6 @@ VALUES(null , 'radha' , 'radha@email.com' , 'radha1234'),
 
 
 
-
 -- SELECT
 -- select all
 SELECT*FROM users;
@@ -57,7 +56,7 @@ SELECT DISTINCT (email) as 'all uniqe emails' FROM users;
 -- unique combination kadu shakto
 SELECT DISTINCT email , password FROM users;
 
--- we can filter rows also with using where like
+-- we can filter rows also with using WHERE like
 SELECT * FROM users WHERE name = 'radha';
 
 -- using condition also we can rows
@@ -82,7 +81,6 @@ WHERE name = 'PRASAD R'
 -- DELETE -->
 DELETE FROM users
 WHERE user_id > 105;
-
 
 
 
