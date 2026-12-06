@@ -1,0 +1,12 @@
+-- Factory Pattern --
+
+- Normally in java, whenever we need an object we use new keyword directly in our main method
+
+- in the factory design pattern we stop doing that
+  instead we create one separate Factory class whose only job to create objects and give them
+  to us whnever we ask
+
+- if we create objets everywhere in our code using new changin anything alter becomes headache
+- by putting all object creation code in one single factory class our main program stay clean and easy to update
+
+- first we created imployes interface
