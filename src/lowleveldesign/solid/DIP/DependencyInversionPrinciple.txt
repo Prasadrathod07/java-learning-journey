@@ -1,0 +1,5 @@
+-- Dependency Inversion --
+
+- High level module should not depend on low level model , insted both should depend on
+  abstraction (like interface) for decoupling system.
+

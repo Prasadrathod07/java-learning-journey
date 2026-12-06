@@ -5,6 +5,6 @@ Open Closed Principle
 
 -- > using interface and adding classes for individual work and can add new to that
 
--- we can easily add new feature or behaviours when required changes
+-- we can easily add new feature or behaviors when required changes
 -- not edit or change existing which is already tested code to add new features
 

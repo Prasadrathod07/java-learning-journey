@@ -3,3 +3,17 @@
 if a child class extends a parent class then we should be able to replace
 the parent object with the child object without breaking the application behavior
 
+correctness ? should not introduce error , exceptions or unexpected behavior
+
+problem :
+assume there is a parent class and that have 3 child classes - parent class do save , open , print but from child class 2 class using save , open , print but third one dont want print
+then that going to use exception for that and that is Liskov substitution principle dont want.
+
+reason : karan te run time error deil jevha main class madhun data pathavala jail ani children exception deil kivha error deil kahitri vegla behaviour deil
+
+solution:
+we create a grand parent class with nesessory which is using in all three child classes like save , open and then we create a new child class for  print with extend parent
+not first 2 classes who want save and open that will go with this print class as parent class and third one only will use grandparent class.
+
+
+solution see in code

@@ -1,0 +1,13 @@
+-- Interface Segregation Principle --
+
+Rule: A class should not be forced to implement methods it does not use.
+
+Problem: If a large interface has 5 methods, every implementing class is forced to implement all 5, even if it only needs 2.
+
+Fix: Break large ("fat") interfaces into smaller, specific interfaces so that each class only implements the exact methods relevant to its work.
+
+
+LSP VS ISP
+- In LSP child has to follow the contract of the parent
+
+- In ISP , we are segrating the interface but still it need to follow lsp for the functions it is implementing
