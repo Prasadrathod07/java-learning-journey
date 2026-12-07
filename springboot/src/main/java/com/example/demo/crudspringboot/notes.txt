@@ -1,0 +1,28 @@
+Client -- HTTP Req --> Server (return) -- HTTP Response --> Client
+
+- Learning with postman so here client is Postman
+   - Post Request with endpoint (endpoint - complete url map with any method)
+
+seperate class use for each responsibility for individual
+    //EndPoint listen
+    //business logic
+    //interact with DB to store
+    // response back to client (postman)
+
+
+----> Controller - service - Repository
+
+    Postman to
+
+    Student Controller -- > Endpoint listen --> /api/students
+
+    to
+
+    Student Service --> Business Logic
+
+    to
+
+    Student Repository --> Database Interact
+
+
+ // Entity -- > ashi class jila database madhe convert vhaycha aahe

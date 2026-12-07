@@ -1,0 +1,26 @@
+==========
+//dependency injection
+- when one class needs another class to do its work , it is called dependency
+example , a car class need an engine class to run - so engine is dependency of car
+
+-
+a class shold ask what it needs and not it build everything itself
+
+- constructor
+- set
+
+--> IOC -->  Inversion of control
+             Idea or principle
+
+             and Dependency injection is the approach to achieve IOC
+- normally in core java we create and manage object usign new keywoord
+in IoC we give this control to spring framework
+  --> insted of us creating objects , spring create - manage and destroy object for us automaticaly
+  --> giving our control to spring is call inversion on controll
+
+spring frameword --> IOC container
+                                  : Create object
+                                    manage object
+                                    connects object together
+
+bean --> bean is nothing but object in spring language
